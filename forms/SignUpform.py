@@ -40,10 +40,10 @@ def openSignupForm(parent):
           font=('Tahoma', 10)).pack(anchor='w', pady=(0, 18))
 
     fields = []
-    labels = ['Full name', 'Email address', 'Password', 'Confirm password']
+    labels = ['Full name', 'Email address', 'password', 'Confirm password']
     for label in labels:
         Label(frame, text=label, bg=BG, fg=DARK, font=('Tahoma', 10, 'bold')).pack(anchor='w', pady=(7, 5))
-        entry = ttk.Entry(frame, width=48, font=('Tahoma', 11), show='●' if 'Password' in label else '')
+        entry = ttk.Entry(frame, width=48, font=('Tahoma', 11), show='*' if 'password' in label else '')
         entry.pack(anchor='w', ipady=6)
         fields.append(entry)
     ent_name, ent_email, ent_password, ent_confirm = fields
